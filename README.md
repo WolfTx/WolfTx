@@ -1,6 +1,6 @@
 ## Hallo, ich bin Thomas 👋
 
-Senior Software und Embedded Engineer, Dipl.-Ing. (FH) für Elektrotechnik. Seit über 25 Jahren baue ich Software für Geräte, die lange laufen müssen und sich nicht einfach neu starten lassen. Seit 1998 in der Industrie, seit 2025 freiberuflich, zu Hause in Naturns in Südtirol.
+Senior Software und Embedded Engineer, Dipl.-Ing. (FH) für Elektrotechnik. Seit über 25 Jahren baue ich Software für Geräte, die lange laufen müssen und sich nicht einfach neu starten lassen. Seit 1998 in der Industrie, seit 2025 freiberuflich, zu Hause in Naturns in Südtirol und Erlangen/Bayern.
 
 Zwei Standbeine, eine Person:
 
@@ -32,6 +32,6 @@ Marketing und Technik aus einer Hand, so individuell wie dein Betrieb. Websites,
 - Freiberuflich (Industrie): [thomas-wolfsteiner.de](https://thomas-wolfsteiner.de)
 - Digitalwerkstatt (kleine Betriebe): [t-wolf.it](https://t-wolf.it)
 - E-Mail: [mail@thomas-wolfsteiner.de](mailto:mail@thomas-wolfsteiner.de)
-- Standort: Naturns, Südtirol
+- Standort: Naturns, Südtirol und Erlangen
 
 > Nachgeprüft wird am Gerät, nicht auf dem Papier.
