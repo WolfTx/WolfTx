@@ -1,6 +1,6 @@
 ## Hallo, ich bin Thomas 👋
 
-Senior-Software-Entwickler und Dipl.-Ing. für Elektrotechnik aus Naturns in Südtirol. Über 25 Jahre Erfahrung in Industrie, Security und Digitalisierung, jetzt auch für dein Projekt.
+Senior-Software-Entwickler und Dipl.-Ing. für Elektrotechnik mit Wohnsitz in Naturns in Südtirol und Erlangen. Über 25 Jahre Erfahrung in Industrie, Security und Digitalisierung, jetzt auch für dein Projekt.
 
 Ob Systemadministration, Cybersecurity, Linux, Pentesting, KI-Beratung oder technischer Support: mit fundierter Industrieerfahrung und Weitblick unterstütze ich Betriebe und Privatkunden. Von der IT-Sicherheitsanalyse bis zur Webpräsenz, mit Know-how und persönlichem Einsatz. Ich verspreche nichts, was ich nicht halten kann.
 
