@@ -1,23 +1,37 @@
 ## Hallo, ich bin Thomas 👋
 
-Senior-Software-Entwickler und Dipl.-Ing. für Elektrotechnik mit Wohnsitz in Naturns in Südtirol und Erlangen. Über 25 Jahre Erfahrung in Industrie, Security und Digitalisierung, jetzt auch für dein Projekt.
+Senior Software und Embedded Engineer, Dipl.-Ing. (FH) für Elektrotechnik. Seit über 25 Jahren baue ich Software für Geräte, die lange laufen müssen und sich nicht einfach neu starten lassen. Seit 1998 in der Industrie, seit 2025 freiberuflich, zu Hause in Naturns in Südtirol.
 
-Ob Systemadministration, Cybersecurity, Linux, Pentesting, KI-Beratung oder technischer Support: mit fundierter Industrieerfahrung und Weitblick unterstütze ich Betriebe und Privatkunden. Von der IT-Sicherheitsanalyse bis zur Webpräsenz, mit Know-how und persönlichem Einsatz. Ich verspreche nichts, was ich nicht halten kann.
+Zwei Standbeine, eine Person:
 
-### Woran ich arbeite
+### Freiberuflich: Embedded Linux und sichere Systeme
 
-- **Security und IT-Sicherheitsanalysen:** Pentesting, Härtung, eigene Werkzeuge
-- **Linux und Systemadministration:** vom Server bis zum Embedded-System
-- **KI, lokal und praxisnah:** eigene Modelle auf eigener Hardware, KI-Beratung und Schulungen
-- **Entwicklung:** saubere, schnelle und sichere Lösungen, Web inklusive
+[thomas-wolfsteiner.de](https://thomas-wolfsteiner.de)
 
-### T-Wolf.it
+Hardwarenahe Software und sichere eingebettete Systeme für die Industrie. Signierter Start, geschützte Schlüssel, ein Updateweg, der im Feld funktioniert. Linux auf kundenspezifischer Hardware, von Yocto bis zum Treiber.
 
-Ich bin Teil von [T-Wolf.it](https://t-wolf.it), der Digitalwerkstatt für kleine Betriebe. Marketing und Technik aus einer Hand, so individuell wie dein Betrieb.
+- **Embedded Linux und BSP:** Linux auf eigener Hardware, reproduzierbare Abbilder
+- **Sichere Systeme:** Vertrauenskette vom Einschalten bis zum Kernel, Secure Boot, signierte Updates, Systemhärtung
+- **Vernetzte Geräte:** Maschinen und Sensorik im Feld, Fernupdates (OTA)
+- **Qualität und Normen:** geprüfte Software mit belegbarem Nachweis, IEC 62443, Cyber Resilience Act, SBOM
+
+Branchen: Industrieautomation, Energietechnik, Medizintechnik, Fahrzeug und Off-Highway, Verpackungstechnik. Zertifiziert als Certified Automotive Cyber-Security Professional (CACSP, SGS-TÜV Saar).
+
+### T-Wolf.it: Digitalwerkstatt für kleine Betriebe
+
+[t-wolf.it](https://t-wolf.it)
+
+Marketing und Technik aus einer Hand, so individuell wie dein Betrieb. Websites, Digitalisierung, KI-Beratung und KI-Schulungen, sauber, schnell und sicher umgesetzt.
+
+### Werkzeugkasten
+
+`Yocto` · `Buildroot` · `Linux-Kernel` · `U-Boot` · `Device Tree` · `systemd` · `ARM` · `C` · `C++` · `Qt` · `CMake` · `Docker` · `Secure Boot` · `OP-TEE` · `TrustZone` · `OpenSSL / PKI` · `SWUpdate` · `TLS / mTLS` · `CAN / CANopen` · `MQTT` · `LoRaWAN` · `PROFINET` · `EtherCAT` · `MISRA C/C++` · `Valgrind` · `Google Test` · `KI / LLMs lokal`
 
 ### Kontakt
 
-- Web: [t-wolf.it](https://t-wolf.it)
-- Standort: Naturns, Südtirol / Erlangen
+- Freiberuflich (Industrie): [thomas-wolfsteiner.de](https://thomas-wolfsteiner.de)
+- Digitalwerkstatt (kleine Betriebe): [t-wolf.it](https://t-wolf.it)
+- E-Mail: [mail@thomas-wolfsteiner.de](mailto:mail@thomas-wolfsteiner.de)
+- Standort: Naturns, Südtirol
 
-> International erfahren. Lokal engagiert.
+> Nachgeprüft wird am Gerät, nicht auf dem Papier.
